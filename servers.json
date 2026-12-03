@@ -1,8 +1,8 @@
 {
-"servers": [
-{
-"name": "WWOIVES",
-"address": "https://one-gdc1.onrender.com/",
-}
-]
+    "servers": [
+        {
+            "name": "WWOIVES",
+            "address": "https://one-gdc1.onrender.com/"
+        }
+    ]
 }
